@@ -1,0 +1,1 @@
+Ja tinha conhecimento basico de git atravez de outros cursos e tambem pela necessidade de aprendizado de versionamento de codigo. Acredito ser um conteudo extremamente necessario levando em consideração que a maioria das empresas de tecnologia faz o uso do mesmo.
